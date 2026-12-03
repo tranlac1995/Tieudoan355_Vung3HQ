@@ -1,8 +1,8 @@
 {
-  "name": "Thư viện học tập điện tử",
-  "short_name": "Thư viện học tập",
-  "start_url": "./",
-  "scope": "./",
+  "name": "Tieudoan355_Vung3HQ",
+  "short_name": "Tieudoan355_Vung3HQ",
+  "start_url": "Tieudoan355_Vung3HQ/",
+  "scope": "Tieudoan355_Vung3HQ/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#123e2b",
