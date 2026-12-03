@@ -1,8 +1,10 @@
+
+```json
 {
-  "name": "Tieudoan355_Vung3HQ",
-  "short_name": "Tieudoan355_Vung3HQ",
-  "start_url": "Tieudoan355_Vung3HQ/",
-  "scope": "Tieudoan355_Vung3HQ/",
+  "name": "Tiểu đoàn 355 - Vùng 3 Hải quân",
+  "short_name": "Tiểu đoàn 355",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#123e2b",
@@ -10,12 +12,15 @@
     {
       "src": "./icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "src": "./icon-152.png",
-      "sizes": "152x152",
-      "type": "image/png"
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
+```
