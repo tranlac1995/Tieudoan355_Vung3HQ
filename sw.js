@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "thu-vien-hoc-tap-v1";
+const CACHE_NAME = "Tieudoan355_Vung3HQ";
 
 const FILES_TO_CACHE = [
   "./",
